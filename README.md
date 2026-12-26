@@ -83,7 +83,13 @@ provider-network-value-based-care-analytics/
 |   |-- test_pipeline.py
 |
 |-- docs/
-|   |-- Provider_Network_Value_Based_Care_Analytics_Blueprint.md
+|   |-- architecture.md
+|   |-- custom_data_guide.md
+|   |-- dashboard_spec.md
+|   |-- data_dictionary.md
+|   |-- data_sources.md
+|   |-- kpi_dictionary.md
+|   |-- model_cards.md
 |
 |-- data/
 |   |-- raw/
