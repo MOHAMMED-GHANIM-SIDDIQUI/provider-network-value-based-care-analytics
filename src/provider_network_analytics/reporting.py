@@ -238,30 +238,30 @@ TEMPLATE = r"""<!doctype html>
   <main class="shell">
     <section class="hero" id="overview">
       <div class="hero-copy">
-        <div class="eyebrow">Provider network and value-based care command center</div>
-        <h1>Benchmark providers, markets, ACOs, and contract opportunities.</h1>
-        <p class="subtitle">A deployable analytics product for provider peer comparison, quality intervention, ACO performance, market strategy, and value-based contracting decisions.</p>
+        <div class="eyebrow">Provider network dashboard</div>
+        <h1>Providers compared by cost and quality</h1>
+        <p class="subtitle">Compares providers, hospitals, markets and accountable care organisations (ACOs), and shows where a value-based contract could be considered.</p>
         <div class="hero-actions"><a class="chip primary" href="#contracting">Open Contract Queue</a><a class="chip" href="#governance">View Governance</a></div>
       </div>
       <article class="panel"><h3>Specialty Payment Mix</h3><div id="specialtyChart" class="chart"></div></article>
     </section>
     <section class="grid metrics" id="metrics"></section>
     <section class="section" id="providers">
-      <div class="section-head"><div><h2>Provider Peer Benchmarking</h2><p>Compare providers by cost, utilization, quality, and outlier score within network context.</p></div></div>
+      <div class="section-head"><div><h2>Provider comparison</h2><p>Cost, use of services, quality and how unusual each provider is.</p></div></div>
       <div class="grid two">
-        <article class="panel"><h3>Cost vs Utilization Matrix</h3><div id="providerChart" class="chart"></div></article>
-        <article class="panel"><h3>Provider Benchmark Table</h3><div class="toolbar"><input id="providerSearch" type="search" placeholder="Search provider, specialty, market"><button data-export="providerTable">Export CSV</button></div><div class="table-wrap"><table id="providerTable"></table></div></article>
+        <article class="panel"><h3>Cost and use of services</h3><div id="providerChart" class="chart"></div></article>
+        <article class="panel"><h3>Provider table</h3><div class="toolbar"><input id="providerSearch" type="search" placeholder="Search provider, specialty, market"><button data-export="providerTable">Export CSV</button></div><div class="table-wrap"><table id="providerTable"></table></div></article>
       </div>
     </section>
     <section class="section" id="contracting">
-      <div class="section-head"><div><h2>Contracting Opportunity</h2><p>Rank providers by volume, quality, efficiency, market need, and stability.</p></div></div>
+      <div class="section-head"><div><h2>Contract candidates</h2><p>Providers ranked by volume, quality, cost, market need and stability.</p></div></div>
       <article class="panel"><div class="toolbar"><input id="contractSearch" type="search" placeholder="Search provider, tier, action"><button data-export="contractTable">Export CSV</button></div><div class="table-wrap"><table id="contractTable"></table></div></article>
     </section>
     <section class="section" id="quality">
-      <div class="section-head"><div><h2>ACO And Hospital Quality</h2><p>Balance savings, quality, readmissions, and intervention priorities.</p></div></div>
+      <div class="section-head"><div><h2>ACO And Hospital Quality</h2><p>Savings, quality scores and readmissions.</p></div></div>
       <div class="grid two">
         <article class="panel"><h3>ACO Savings vs Quality</h3><div id="acoChart" class="chart"></div></article>
-        <article class="panel"><h3>Market Opportunity Leaders</h3><div id="marketChart" class="chart"></div></article>
+        <article class="panel"><h3>Markets with the highest scores</h3><div id="marketChart" class="chart"></div></article>
       </div>
       <div class="grid two" style="margin-top:14px;">
         <article class="panel"><h3>Hospital Quality Scorecard</h3><div class="toolbar"><input id="hospitalSearch" type="search" placeholder="Search facility, state, action"><button data-export="hospitalTable">Export CSV</button></div><div class="table-wrap"><table id="hospitalTable"></table></div></article>
@@ -269,14 +269,14 @@ TEMPLATE = r"""<!doctype html>
       </div>
     </section>
     <section class="section" id="markets">
-      <div class="section-head"><div><h2>Market Strategy</h2><p>Surface high-cost markets, quality gaps, density gaps, and network strategy priorities.</p></div></div>
+      <div class="section-head"><div><h2>Markets</h2><p>Markets with high costs, lower quality or few providers.</p></div></div>
       <div class="grid two">
-        <article class="panel"><h3>Market Opportunity</h3><div class="toolbar"><input id="marketSearch" type="search" placeholder="Search market, state, action"><button data-export="marketTable">Export CSV</button></div><div class="table-wrap"><table id="marketTable"></table></div></article>
-        <article class="panel"><h3>Provider Outlier Queue</h3><div class="toolbar"><input id="outlierSearch" type="search" placeholder="Search provider, reason, action"><button data-export="outlierTable">Export CSV</button></div><div class="table-wrap"><table id="outlierTable"></table></div></article>
+        <article class="panel"><h3>Market scores</h3><div class="toolbar"><input id="marketSearch" type="search" placeholder="Search market, state, action"><button data-export="marketTable">Export CSV</button></div><div class="table-wrap"><table id="marketTable"></table></div></article>
+        <article class="panel"><h3>Unusual providers</h3><div class="toolbar"><input id="outlierSearch" type="search" placeholder="Search provider, reason, action"><button data-export="outlierTable">Export CSV</button></div><div class="table-wrap"><table id="outlierTable"></table></div></article>
       </div>
     </section>
     <section class="section" id="governance">
-      <div class="section-head"><div><h2>Governance</h2><p>Quality checks and scoring model cards.</p></div></div>
+      <div class="section-head"><div><h2>Governance</h2><p>Data checks and how the scores are calculated.</p></div></div>
       <div class="grid two">
         <article class="panel"><h3>Data Quality</h3><div class="table-wrap"><table id="qualityTable"></table></div></article>
         <article class="panel"><h3>Score Metrics</h3><div id="scoreMetrics"></div></article>
