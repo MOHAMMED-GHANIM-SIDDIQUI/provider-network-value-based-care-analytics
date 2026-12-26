@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/provider-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/provider-light.svg" width="100%" alt="Provider network"></picture>
+
 # Provider Network Performance & Value-Based Care Analytics Platform
 ### A premium analytics command center for provider benchmarking, ACO performance, quality, market opportunity, and contracting strategy
 
